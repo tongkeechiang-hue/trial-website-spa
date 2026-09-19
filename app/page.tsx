@@ -17,7 +17,7 @@ import {
   X,
 } from "lucide-react";
 
-type Locale = "en" | "id" | "zh" | "fr" | "ko" | "ja";
+type Locale = "en" | "id" | "zh" | "fr" | "ko" | "ja" | "ru";
 
 const locales: Array<{ code: Locale; label: string }> = [
   { code: "en", label: "EN" },
@@ -26,6 +26,7 @@ const locales: Array<{ code: Locale; label: string }> = [
   { code: "fr", label: "FR" },
   { code: "ko", label: "KO" },
   { code: "ja", label: "JP" },
+  { code: "ru", label: "RU" },
 ];
 
 const areas = ["Seminyak", "Canggu", "Kuta", "Ubud", "Nusa Dua", "Sanur", "Uluwatu", "Pererenan"];
@@ -52,42 +53,49 @@ const content = {
         name: "Pregnancy Relaxing Massage",
         tag: "Prenatal care",
         text: "Gentle support for expecting mothers, focused on relaxation, comfort, back tension, and better rest.",
+        image: "/images/pregnancy-massage-hot-stone.jpg",
         rates: ["60 mins / IDR 250k"],
       },
       {
         name: "Foot Massage",
         tag: "Quick relief",
         text: "Focused foot therapy to release tired legs after walking, travel, shopping, surf days, or long flights.",
+        image: "/images/foot-massage.jpg",
         rates: ["60 mins / IDR 150k"],
       },
       {
         name: "Lymphatic Massage",
         tag: "Body reset",
         text: "Light rhythmic massage to support circulation, reduce heaviness, and help the body feel refreshed.",
+        image: "/images/lymphatic-massage.jpg",
         rates: ["60 mins / IDR 250k"],
       },
       {
         name: "Balinese Massage",
         tag: "Classic Bali",
         text: "A traditional full-body massage with warm oil, flowing palm pressure, and gentle stretches.",
+        image: "/images/balinese-massage.jpg",
         rates: ["60 mins / IDR 200k"],
       },
       {
         name: "Deep Tissue Massage",
         tag: "Strong pressure",
         text: "Firm pressure massage for tight shoulders, back tension, tired muscles, and deeper body recovery.",
+        image: "/images/deep-tissue-massage.jpg",
         rates: ["60 mins / IDR 300k"],
       },
       {
         name: "Lomi Lomi Massage",
         tag: "Flowing touch",
         text: "Long, flowing movements inspired by Hawaiian bodywork for deep relaxation and softer muscle release.",
+        image: "/images/lomi-lomi-massage.jpg",
         rates: ["60 mins / IDR 300k"],
       },
       {
         name: "Aromatic Relaxing Massage",
         tag: "Calm ritual",
         text: "A gentle aromatic oil massage for stress relief, better rest, and a peaceful spa feeling at your stay.",
+        image: "/images/aromatic-relaxing-massage.jpg",
         rates: ["60 mins / IDR 250k"],
       },
       {
@@ -96,6 +104,20 @@ const content = {
         text: "Heated stones and relaxing massage pressure to melt tension and create a deeper sense of calm.",
         image: "/images/hot-stone-massage.png",
         rates: ["90 mins / IDR 500k"],
+      },
+      {
+        name: "Scrub Spa Package",
+        tag: "Body polish",
+        text: "A refreshing body scrub ritual to smooth, cleanse, and brighten the skin before or after your massage.",
+        image: "/images/scrub-spa-package.jpg",
+        rates: ["Price by request"],
+      },
+      {
+        name: "Sun Burn Massage",
+        tag: "Sun recovery",
+        text: "A gentle cooling massage for sun-exposed skin, focused on soothing comfort, hydration, and relaxed recovery after Bali beach days.",
+        image: "/images/sun-burn-massage.jpg",
+        rates: ["Price by request"],
       },
     ],
     howEyebrow: "How it works",
@@ -157,42 +179,49 @@ const content = {
         name: "Pregnancy Relaxing Massage",
         tag: "Prenatal care",
         text: "Pijat lembut untuk ibu hamil, fokus pada relaksasi, kenyamanan, punggung tegang, dan tidur lebih nyenyak.",
+        image: "/images/pregnancy-massage-hot-stone.jpg",
         rates: ["60 menit / IDR 250k"],
       },
       {
         name: "Foot Massage",
         tag: "Quick relief",
         text: "Terapi kaki untuk melepas lelah setelah jalan jauh, perjalanan, shopping, surf day, atau penerbangan panjang.",
+        image: "/images/foot-massage.jpg",
         rates: ["60 menit / IDR 150k"],
       },
       {
         name: "Lymphatic Massage",
         tag: "Body reset",
         text: "Pijatan ritmis ringan untuk membantu sirkulasi, mengurangi rasa berat, dan membuat tubuh terasa lebih segar.",
+        image: "/images/lymphatic-massage.jpg",
         rates: ["60 menit / IDR 250k"],
       },
       {
         name: "Balinese Massage",
         tag: "Classic Bali",
         text: "Pijat tradisional full-body dengan warm oil, tekanan telapak yang mengalir, dan stretching lembut.",
+        image: "/images/balinese-massage.jpg",
         rates: ["60 menit / IDR 200k"],
       },
       {
         name: "Deep Tissue Massage",
         tag: "Strong pressure",
         text: "Pijat tekanan kuat untuk bahu kaku, punggung tegang, otot lelah, dan recovery tubuh yang lebih dalam.",
+        image: "/images/deep-tissue-massage.jpg",
         rates: ["60 menit / IDR 300k"],
       },
       {
         name: "Lomi Lomi Massage",
         tag: "Flowing touch",
         text: "Gerakan panjang dan mengalir ala Hawaiian bodywork untuk relaksasi mendalam dan melepas otot secara lembut.",
+        image: "/images/lomi-lomi-massage.jpg",
         rates: ["60 menit / IDR 300k"],
       },
       {
         name: "Aromatic Relaxing Massage",
         tag: "Calm ritual",
         text: "Pijat lembut dengan aromatic oil untuk stress relief, tidur lebih baik, dan suasana spa yang tenang.",
+        image: "/images/aromatic-relaxing-massage.jpg",
         rates: ["60 menit / IDR 250k"],
       },
       {
@@ -201,6 +230,20 @@ const content = {
         text: "Batu hangat dan tekanan pijat relaksasi untuk mencairkan ketegangan dan memberi rasa tenang lebih dalam.",
         image: "/images/hot-stone-massage.png",
         rates: ["90 menit / IDR 500k"],
+      },
+      {
+        name: "Scrub Spa Package",
+        tag: "Body polish",
+        text: "Ritual body scrub yang menyegarkan untuk membantu menghaluskan, membersihkan, dan mencerahkan kulit sebelum atau sesudah pijat.",
+        image: "/images/scrub-spa-package.jpg",
+        rates: ["Harga sesuai request"],
+      },
+      {
+        name: "Sun Burn Massage",
+        tag: "Sun recovery",
+        text: "Pijat lembut dengan sensasi menenangkan untuk kulit setelah terpapar matahari, fokus pada kenyamanan, hidrasi, dan recovery setelah beach day di Bali.",
+        image: "/images/sun-burn-massage.jpg",
+        rates: ["Harga sesuai request"],
       },
     ],
     howEyebrow: "Cara booking",
@@ -241,6 +284,132 @@ const content = {
     ],
     footerCopy: "Professional home massage dan spa ritual di seluruh Bali.",
     footerCta: "Booking via WhatsApp",
+  },
+  ru: {
+    nav: ["Услуги", "Как это работает", "Политика", "Районы", "FAQ"],
+    hero: {
+      eyebrow: "Массаж на дому, вилле и в отеле на Бали",
+      title: "Не нужно ехать в спа. Наслаждайтесь премиальным массажем у себя на Бали.",
+      copy: "Kembang Bali Home Spa Service привозит профессиональный терапевтический массаж, уход за телом и процедуры для пар прямо на вашу виллу, в отель или домой на Бали.",
+      primary: "Написать - проверить время",
+      secondary: "Посмотреть процедуры",
+      proof: ["От IDR 250k / 60 мин", "Транспорт терапевта включен", "Сертифицированные профессиональные терапевты", "Доступно ежедневно"],
+    },
+    booking: ["Локация", "Вилла, отель или дом", "Время", "Сегодня или по расписанию", "Запрос", "Массаж, скраб, уход за лицом, уход за волосами", "Быстрое бронирование"],
+    servicesEyebrow: "Меню процедур",
+    servicesTitle: "Удобное меню услуг для быстрого бронирования",
+    servicesCopy: "Меню сфокусировано на процедурах, которые гости чаще всего ищут на Бали: классический массаж, восстановление после солнца, уход для беременных, массаж для пар и простые дополнительные ритуалы.",
+    serviceBook: "Забронировать в WhatsApp",
+    services: [
+      {
+        name: "Pregnancy Relaxing Massage",
+        tag: "Уход для беременных",
+        text: "Мягкая поддержка для будущих мам с фокусом на расслабление, комфорт, напряжение в спине и более спокойный отдых.",
+        image: "/images/pregnancy-massage-hot-stone.jpg",
+        rates: ["60 мин / IDR 250k"],
+      },
+      {
+        name: "Foot Massage",
+        tag: "Быстрое облегчение",
+        text: "Фокусная терапия стоп для усталых ног после прогулок, поездок, шопинга, серфинга или долгого перелета.",
+        image: "/images/foot-massage.jpg",
+        rates: ["60 мин / IDR 150k"],
+      },
+      {
+        name: "Lymphatic Massage",
+        tag: "Перезагрузка тела",
+        text: "Легкий ритмичный массаж для поддержки циркуляции, уменьшения тяжести и ощущения свежести в теле.",
+        image: "/images/lymphatic-massage.jpg",
+        rates: ["60 мин / IDR 250k"],
+      },
+      {
+        name: "Balinese Massage",
+        tag: "Классика Бали",
+        text: "Традиционный массаж всего тела с теплым маслом, плавным давлением ладонями и мягкой растяжкой.",
+        image: "/images/balinese-massage.jpg",
+        rates: ["60 мин / IDR 200k"],
+      },
+      {
+        name: "Deep Tissue Massage",
+        tag: "Сильное давление",
+        text: "Глубокий массаж для зажатых плеч, напряженной спины, уставших мышц и более глубокого восстановления.",
+        image: "/images/deep-tissue-massage.jpg",
+        rates: ["60 мин / IDR 300k"],
+      },
+      {
+        name: "Lomi Lomi Massage",
+        tag: "Плавное касание",
+        text: "Длинные плавные движения в стиле гавайской техники для глубокого расслабления и мягкого освобождения мышц.",
+        image: "/images/lomi-lomi-massage.jpg",
+        rates: ["60 мин / IDR 300k"],
+      },
+      {
+        name: "Aromatic Relaxing Massage",
+        tag: "Спокойный ритуал",
+        text: "Мягкий массаж с ароматическим маслом для снятия стресса, лучшего отдыха и спокойного спа-настроения.",
+        image: "/images/aromatic-relaxing-massage.jpg",
+        rates: ["60 мин / IDR 250k"],
+      },
+      {
+        name: "Hot Stone Massage",
+        tag: "Теплая терапия",
+        text: "Теплые камни и расслабляющее массажное давление помогают снять напряжение и создать глубокое чувство спокойствия.",
+        image: "/images/hot-stone-massage.png",
+        rates: ["90 мин / IDR 500k"],
+      },
+      {
+        name: "Scrub Spa Package",
+        tag: "Скраб для тела",
+        text: "Освежающий ритуал скраба для тела, который помогает сделать кожу более гладкой, чистой и сияющей до или после массажа.",
+        image: "/images/scrub-spa-package.jpg",
+        rates: ["Цена по запросу"],
+      },
+      {
+        name: "Sun Burn Massage",
+        tag: "Восстановление после солнца",
+        text: "Мягкий охлаждающий массаж для кожи после солнца, направленный на комфорт, увлажнение и расслабленное восстановление после пляжного дня на Бали.",
+        image: "/images/sun-burn-massage.jpg",
+        rates: ["Цена по запросу"],
+      },
+    ],
+    howEyebrow: "Как это работает",
+    howTitle: "Заказать мобильный массаж очень просто.",
+    steps: [
+      ["Напишите нам в WhatsApp", "Нажмите кнопку бронирования, отправьте район, желаемое время, услугу и количество гостей."],
+      ["Подтверждаем терапевта и время", "Наша команда подтверждает слот, доступность терапевта и детали поездки до оплаты."],
+      ["Готовим спа-набор", "Терапевт приезжает с маслами, простынями, полотенцами, чистыми инструментами и расслабляющей музыкой. Процедура проводится на кровати клиента."],
+    ],
+    trust: [
+      ["Только профессиональный уход", "Терапевтический массаж, расслабление, wellness и восстановительные процедуры для тела."],
+      ["Готово для вилл", "Сервис подходит для вилл, отелей, домов, ретритов и подготовки к свадьбе на Бали."],
+      ["Уважительный опыт", "Четкие границы защищают клиентов и терапевтов от неуместных запросов."],
+    ],
+    policyEyebrow: "Официальное уведомление",
+    policyTitle: "Политика профессионального массажа на дому",
+    policyIntro: "Kembang Bali Home Spa Service предоставляет профессиональный терапевтический массаж на дому от обученных и опытных терапевтов.",
+    policyOfferTitle: "Что мы предлагаем",
+    policyNoTitle: "Что мы не предоставляем",
+    policyOffers: ["Только профессиональный терапевтический массаж", "Расслабляющие, wellness и восстановительные процедуры для тела", "Обученные и опытные массажные терапевты", "Массаж на дому, вилле и в отеле на Бали"],
+    policyNos: ["Чувственный массаж", "Эротические или сексуальные услуги", "Special service или похожие запросы", "Фотографии терапевтов или личные фотографии"],
+    policyNote: "Любые неуместные запросы, фотографии или поведение не принимаются. Связываясь с нами через WhatsApp, вы подтверждаете, что понимаете и принимаете эту политику.",
+    areasEyebrow: "Зона обслуживания",
+    areasTitle: "Расслабление у вашей двери по всему Бали",
+    areasCopy: "Где бы вы ни остановились на Бали, наша команда выездного массажа может приехать на вашу виллу, в отель или домой. Для удаленных локаций мы подтверждаем возможность поездки до оплаты.",
+    quote: "\"У меня был потрясающий опыт deep tissue massage. Терапевт был профессиональным, умелым и помог мне полностью расслабиться. Очень рекомендую качественный терапевтический массаж на Бали.\"",
+    quoteBy: "Отзыв гостя",
+    ctaTitle: "Готовы превратить комнату в спокойное спа-пространство?",
+    ctaCopy: "Отправьте вашу локацию и выбранную процедуру. Мы ответим с ближайшим доступным временем.",
+    ctaButton: "Написать для быстрого бронирования",
+    faqEyebrow: "FAQ",
+    faqTitle: "Что полезно знать перед бронированием",
+    faqs: [
+      ["Как быстро может приехать терапевт?", "Бронирование в тот же день доступно примерно от 90 минут вперед, в зависимости от района и доступности терапевтов."],
+      ["Вы привозите массажную кушетку?", "Нет. Процедуры проводятся на кровати клиента. Мы привозим масла, простыни, полотенца, чистые инструменты и расслабляющую музыку. Вам нужно только подготовить комфортное тихое место."],
+      ["Вы приезжаете на виллы и в отели?", "Да. Мы обслуживаем частные виллы, отели, резиденции, офисы, ретриты и локации подготовки к свадьбе по всему Бали."],
+      ["Как забронировать?", "Нажмите WhatsApp, отправьте район, услугу, желаемое время и количество гостей. Наша команда подтвердит доступность и оплату."],
+    ],
+    footerCopy: "Профессиональный массаж на дому и спа-ритуалы по всему Бали.",
+    footerCta: "Забронировать в WhatsApp",
   },
 };
 
@@ -386,6 +555,19 @@ function generalBookingMessage(locale: Locale) {
     ].join("\n");
   }
 
+  if (locale === "ru") {
+    return [
+      "Здравствуйте, Kembang Bali Home Spa Service. Я хочу забронировать home spa service.",
+      "",
+      "Локация: ",
+      "Дата/время: ",
+      "Количество гостей: ",
+      "Выбранная процедура: ",
+      "",
+      "Пожалуйста, отправьте ближайшее доступное время и итоговую стоимость. Спасибо.",
+    ].join("\n");
+  }
+
   return [
     "Hello Kembang Bali Home Spa Service, I would like to book a home spa service.",
     "",
@@ -411,6 +593,19 @@ function packageBookingMessage(service: { name: string; rates: string[] }, local
       "Jumlah orang: ",
       "",
       "Mohon konfirmasi ketersediaan terapis dan total harga. Terima kasih.",
+    ].join("\n");
+  }
+
+  if (locale === "ru") {
+    return [
+      `Здравствуйте, Kembang Bali Home Spa Service. Я хочу забронировать ${service.name}.`,
+      "",
+      `Детали пакета: ${priceDetail}`,
+      "Локация: ",
+      "Дата/время: ",
+      "Количество гостей: ",
+      "",
+      "Пожалуйста, подтвердите доступность терапевта и итоговую стоимость. Спасибо.",
     ].join("\n");
   }
 
